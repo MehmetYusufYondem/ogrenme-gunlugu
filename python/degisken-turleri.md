@@ -1,5 +1,8 @@
 # Python'da Değişken Türleri
 
+## Nerede karşılaştım?
+Python ile temel programlama mantığını öğrenirken karşılaştım.
+
 ## Ne öğrendim?
 Python'da en sık kullanılan temel değişken türleri şunlardır:
 
@@ -17,3 +20,7 @@ ogrenci_sayisi = 25          # int (Tam sayı)
 ortalama_not = 84.5          # float (Ondalıklı sayı)
 ders_adi = "Programlama"     # str (Karakter dizisi)
 dersten_gecti_mi = True      # bool (Mantıksal değer)
+```
+
+## Kaynak
+[Python Built-in Types](https://docs.python.org/3/library/stdtypes.html)
